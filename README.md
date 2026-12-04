@@ -1,4 +1,4 @@
-# EXP-6-CHARACTERISTICS-OF-UJT
+<img width="762" height="680" alt="image" src="https://github.com/user-attachments/assets/a1eef268-5e1e-4099-b1b1-4ab70d52eb23" /># EXP-6-CHARACTERISTICS-OF-UJT
 1. AIM
 To plot the characteristics of UJT (2N2446) and to determine the intrinsic stand-off ratio from the graph.
 2. APPARATUS REQUIRED
@@ -14,6 +14,8 @@ UJT is the Uni Junction Transistor. It is a three-terminal device. The three ter
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
 4. CIRCUIT DIAGRAM
+<img width="761" height="708" alt="image" src="https://github.com/user-attachments/assets/77f63506-7c0c-4d0f-af74-f5b809925298" />
+
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
@@ -36,6 +38,11 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 9. OBSERVATION
 
 Simulation Results:
+
+<img width="762" height="680" alt="image" src="https://github.com/user-attachments/assets/9c8ab200-6361-4855-b913-dac388a26309" />
+
+<img width="762" height="682" alt="image" src="https://github.com/user-attachments/assets/36010819-f736-4c52-97be-4d1724c52d67" />
+
 
 
 
