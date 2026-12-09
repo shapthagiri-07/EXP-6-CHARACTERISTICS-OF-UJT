@@ -1,4 +1,4 @@
-<img width="762" height="680" alt="image" src="https://github.com/user-attachments/assets/a1eef268-5e1e-4099-b1b1-4ab70d52eb23" /># EXP-6-CHARACTERISTICS-OF-UJT
+# EXP-6-CHARACTERISTICS-OF-UJT
 1. AIM
 To plot the characteristics of UJT (2N2446) and to determine the intrinsic stand-off ratio from the graph.
 2. APPARATUS REQUIRED
@@ -13,15 +13,20 @@ S. No.	Components	Specification	Qty.
 UJT is the Uni Junction Transistor. It is a three-terminal device. The three terminals are emitter, base 1 and base 2. The equivalent circuit consists of two resistors, one variable resistor and one fixed resistor. The ratio of internal resistance is referred to as intrinsic stand-off ratio (η). It is defined as the ratio of the variable resistance to the total resistance.
 Due to the existing PN junction, there will be a voltage drop. If voltage is applied to the emitter, the device will not turn on until the input voltage is less than the drop across the diode plus the drop at the variable resistance R1.
 When the device is turned on, holes move from emitter to base resulting in a current flow. Due to the sudden increase in charge concentration in the base region, conductivity increases. This causes a drop at base 1. If we further increase the emitter voltage, the device undergoes saturation. Hence UJT has three operating regions: (i) cut-off region, (ii) negative resistance region and (iii) saturation region.
-4. CIRCUIT DIAGRAM
-<img width="761" height="708" alt="image" src="https://github.com/user-attachments/assets/77f63506-7c0c-4d0f-af74-f5b809925298" />
-
+4.SPICE SIMULATION
  
 Reference circuit diagram reproduced from the supplied record.
 5. UJT EQUIVALENT CIRCUIT
 The UJT equivalent circuit consists of the inter-base resistance RBB divided into two portions, RB1 and RB2, with the emitter PN junction represented by a diode.
+<img width="1255" height="662" alt="image" src="https://github.com/user-attachments/assets/08582a7a-e7e8-4033-bd06-07ea7f10873a" />
+
 6. UJT CHARACTERISTIC CURVE
 The emitter characteristic is plotted between emitter voltage VE and emitter current IE. The curve contains the cut-off region, peak point, negative resistance region, valley point and saturation region.
+<img width="842" height="435" alt="image" src="https://github.com/user-attachments/assets/5392b310-2375-4ef8-92b9-d0a0f5fc00d2" />
+
+<img width="845" height="437" alt="image" src="https://github.com/user-attachments/assets/5b3669fd-1bd6-433a-ab1e-c610f938833c" />
+
+
  
 Reference model graph from the supplied record.
 7. PROCEDURE
@@ -39,12 +44,6 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 
 Simulation Results:
 
-<img width="762" height="680" alt="image" src="https://github.com/user-attachments/assets/9c8ab200-6361-4855-b913-dac388a26309" />
-
-<img width="762" height="682" alt="image" src="https://github.com/user-attachments/assets/36010819-f736-4c52-97be-4d1724c52d67" />
-
-
-
 
 
 For VBB = 5 V and VBB = 8 V
@@ -53,19 +52,7 @@ VE (V)	IE (mA)	VE (V)	IE (mA)
 			
 			
 			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
-			
+	
 10. CALCULATION
 
 
